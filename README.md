@@ -1,8 +1,18 @@
-# Week 1: Python Basics
+# Python Internship Tasks
 
-My first task for the Yuva Intern Python internship: simple programs using input, variables and conditions.
+My weekly tasks for the Yuva Intern Python internship.
 
-## Contents
+## How to run
+
+1. Open [Google Colab](https://colab.research.google.com).
+2. Choose **File → Upload notebook** and select a `.ipynb` file.
+3. Run each code cell and type the inputs when asked.
+
+## Week 1: Python Basics
+
+Simple programs using input, variables and conditions.
+
+### Contents
 
 `Week1_Python_Basics.ipynb` contains two programs:
 
@@ -17,13 +27,7 @@ My first task for the Yuva Intern Python internship: simple programs using input
 | 33 to below 50 | D |
 | Below 33 | Fail |
 
-## How to run
-
-1. Open [Google Colab](https://colab.research.google.com).
-2. Choose **File → Upload notebook** and select the `.ipynb` file.
-3. Run each code cell and type the inputs when asked.
-
-## Examples
+### Examples
 
 | Program | Input | Result |
 |---|---|---|
@@ -32,9 +36,33 @@ My first task for the Yuva Intern Python internship: simple programs using input
 | Grades | `85, 78, 92, 74, 88` | 83.40%, grade A |
 | Grades | `25, 30, 20, 35, 28` | 27.60%, grade Fail |
 
-## Concepts used
+### Concepts used
 
 Variables, data types, type conversion, `if`/`elif`/`else`, `for` and `while` loops.
+
+## Week 2: Loops and Lists
+
+Repeating work with loops and storing many values in lists.
+
+### Contents
+
+`Week2_Loops_and_Lists.ipynb` contains three programs:
+
+1. **Multiplication table:** prints the table (1 to 10) of any whole number using a `for` loop.
+2. **Student marks:** stores 10 names and marks in lists and prints the topper, lowest scorer, class average and number of students above average.
+3. **Guess the number:** picks a random number from 1 to 100, gives "Too high" or "Too low" hints in a `while` loop and counts the tries.
+
+### Examples
+
+| Program | Input | Result |
+|---|---|---|
+| Table | `7` | `7 x 1 = 7` up to `7 x 10 = 70` |
+| Student marks | none | Topper Neha (95), lowest Ravi (36), average 71.2, 6 above average |
+| Guess the number | your guesses | Hints, then the number of tries |
+
+### Concepts used
+
+`for` and `while` loops, lists, `max`, `min`, `sum`, `len`, `index` and the `random` module.
 
 ## Reference
 
