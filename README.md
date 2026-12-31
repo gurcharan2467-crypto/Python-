@@ -64,6 +64,29 @@ Repeating work with loops and storing many values in lists.
 
 `for` and `while` loops, lists, `max`, `min`, `sum`, `len`, `index` and the `random` module.
 
+## Week 3: Functions and Dictionaries
+
+Organising code into reusable functions and storing data in dictionaries.
+
+### Contents
+
+`Week3_Functions_Dictionaries.ipynb` contains two programs:
+
+1. **Phone book:** functions to add, search, update and delete contacts, with a menu that repeats until you choose Exit.
+2. **Sentence analyser:** a function that returns the number of words, the longest word and how many times each word appears.
+
+### Examples
+
+| Program | Input | Result |
+|---|---|---|
+| Phone book | `1`, `Aman`, `9000000001` | `Contact added.` |
+| Phone book | `2`, `Aman` (after adding) | `Aman : 9000000001` |
+| Sentence analyser | `Python is fun, and learning Python is useful.` | 8 words, longest "learning", "python" and "is" appear twice |
+
+### Concepts used
+
+Functions, parameters, return values, dictionaries, `while` loops and string methods.
+
 ## Reference
 
 [Official Python tutorial: An Informal Introduction to Python](https://docs.python.org/3/tutorial/introduction.html)
